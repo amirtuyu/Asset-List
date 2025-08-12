@@ -1,0 +1,95 @@
+.container-global {
+  max-height: 600px;
+  overflow-y: auto;
+  border-radius: 10px;
+  position: relative;
+  top: -5px;
+}
+.container-global::-webkit-scrollbar {
+  width: 8px;
+}
+
+.container-global::-webkit-scrollbar-thumb {
+  background: #48a9a6;
+  border-radius: 4px;
+}
+.container-asset {
+  background-color: #f7f8f9;
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.container:hover {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.container-info {
+  display: flex;
+  justify-content: space-between;
+  width: 85%;
+}
+.container-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container-Status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  left: -45px;
+  font-weight: bold;
+}
+.container-Nmae {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container-Nmae p {
+  margin-top: 15px;
+}
+.icon-delet {
+  visibility: hidden;
+}
+.icon-edit {
+  visibility: hidden;
+}
+.icon-delet:hover {
+  color: red;
+}
+.icon-edit:hover {
+  color: green;
+}
+.container-asset:hover {
+  cursor: pointer;
+  background-color: #e6e6e6;
+}
+.container-asset:hover .icon-delet {
+  visibility: initial;
+}
+.container-asset:hover .icon-edit {
+  visibility: initial;
+}
+.container-asset:hover .container-Status {
+  left: 0px;
+}
+.details-link:hover .icon-see {
+  color: green;
+}
+.details-link {
+  visibility: hidden;
+}
+.container-asset:hover .details-link {
+  visibility: initial;
+}
+.details-link:hover .icon-notsee {
+  color: red;
+}
+.navlink {
+  text-decoration: none;
+  color: black;
+}

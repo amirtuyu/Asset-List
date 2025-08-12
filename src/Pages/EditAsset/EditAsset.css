@@ -1,0 +1,94 @@
+
+.ant-form-item-label > label {
+  color: #555555;
+  font-weight: 600;
+  font-size: 1rem;
+  user-select: none;
+}
+
+
+.ant-input,
+.ant-input-number,
+.ant-picker,
+.ant-input-affix-wrapper,
+textarea.ant-input {
+  background-color: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  color: #222222;
+  font-size: 1rem;
+  padding: 8px 12px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+
+
+.ant-input:hover,
+.ant-input:focus,
+.ant-input-number:hover,
+.ant-input-number:focus,
+.ant-picker:hover,
+.ant-picker-focused,
+textarea.ant-input:hover,
+textarea.ant-input:focus {
+  border-color: #40a9ff;
+  box-shadow: 0 0 6px rgba(24, 144, 255, 0.3);
+}
+
+
+.ant-input::placeholder,
+textarea.ant-input::placeholder {
+  color: #b0b0b0;
+  font-style: italic;
+}
+
+
+.ant-picker-input > input {
+  color: #222222 !important;
+}
+
+
+.ant-switch {
+  background-color: #d9d9d9;
+  border-radius: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.ant-switch-checked {
+  background-color: #4caf50;
+}
+
+
+.ant-checkbox-inner {
+  background-color: #fff;
+  border: 1.5px solid #d9d9d9;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #1890ff;
+  border-color: #1890ff;
+}
+
+
+button.ant-btn {
+  background-color: #1890ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 28px;
+  font-weight: 600;
+  font-size: 1rem;
+  width: 90px;
+  cursor: pointer;
+  transition: background-color 0.24s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+button.ant-btn:hover {
+  background-color: #40a9ff;
+}

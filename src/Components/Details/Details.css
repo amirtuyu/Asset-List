@@ -1,0 +1,39 @@
+.container-details {
+  width: 95%;
+  height: 200px;
+  background-color: #cfd2d4;
+  position: relative;
+  top: -20px;
+  margin-right: auto;
+  margin-left: auto;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+.containerChart {
+  position: relative;
+  top: 40px;
+  right: 40px;
+}
+.containerDesc {
+  position: relative;
+  top: 40px;
+  left: 20px;
+  width: 250px;
+  max-height: 150px;
+  font-size: 13px;
+  overflow-y: auto;
+}
+.containerDesc::-webkit-scrollbar {
+  width: 8px;
+}
+
+.containerDesc::-webkit-scrollbar-thumb {
+  background: #48a9a6;
+  border-radius: 4px;
+}
+.ant-progress-circle .ant-progress-text {
+  font-size: 14px;
+  font-weight: bold;
+}
